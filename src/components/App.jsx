@@ -1,10 +1,28 @@
+import { use, useState } from "react";
+import Button from "./Button";
+import Count from "./Count";
 
-function App() {
+export default function App() {
+  const [contador, setContador] = useState(0);
   return (
     <>
-      <h1>Olá React</h1>
+      <Count valor={contador} />
+
+      <Button 
+      texto="Diminuir" 
+      contador={contador}
+      setContador={setContador}
+      />
+      <Button 
+      texto="Resetar" 
+      contador={contador}
+      setContador={setContador}
+      />
+      <Button 
+      texto="Aumentar" 
+      contador={contador}
+      setContador={setContador}
+      />
     </>
   );
 }
-
-export default App;
